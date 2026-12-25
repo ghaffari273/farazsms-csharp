@@ -15,10 +15,10 @@
     <Version>1.1.2</Version>
     <Authors>FarazSMS</Authors>
     <Company>FarazSMS</Company>
-    <Description>Official .NET client for FarazSMS / IranPayamak (فراز اس ام اس · ایران پیامک) — https://farazsms.com. Send pattern/OTP, bulk SMS, reports, phonebook, and all 63 endpoints. Works on .NET Framework 4.6.1+ (incl. 4.8) and .NET Core/5+.</Description>
+    <Description>Official .NET client for Faraz SMS (فراز اس ام اس) — https://farazsms.com. Send pattern/OTP, bulk SMS, reports, phonebook, and more. Works on .NET Framework 4.6.1+ (incl. 4.8) and .NET Core/5+.</Description>
     <PackageProjectUrl>https://farazsms.com</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageTags>farazsms;iranpayamak;sms;otp;iran</PackageTags>
+    <PackageTags>farazsms;sms;otp;iran</PackageTags>
     <RepositoryUrl>https://github.com/ghaffari273/farazsms-csharp</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
