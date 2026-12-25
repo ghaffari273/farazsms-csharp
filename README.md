@@ -57,7 +57,7 @@ class Program
 }
 ```
 
-Authentication uses the `Api-Key` header (case-sensitive). The default API base URL is `https://api.iranpayamak.com`, matching [the official OpenAPI server](https://docs.farazsms.com/openapi.json). The default sender line is `90008361`, and every send includes `"number_format": "english"`.
+Authentication uses the `Api-Key` header (case-sensitive). The default API base URL is `https://api.farazsms.com`. The default sender line is `90008361`, and every send includes `"number_format": "english"`.
 
 ## Methods
 

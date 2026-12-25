@@ -45,9 +45,9 @@ namespace FarazSMS
         /// Creates a new client.
         /// </summary>
         /// <param name="apiKey">Your Faraz SMS API key. Sent as the <c>Api-Key</c> header.</param>
-        /// <param name="baseUrl">API base URL. Defaults to https://api.iranpayamak.com</param>
+        /// <param name="baseUrl">API base URL. Defaults to https://api.farazsms.com</param>
         /// <param name="httpClient">Optional custom <see cref="HttpClient"/>. If null, one is created and owned by this instance.</param>
-        public FarazSMS(string apiKey, string baseUrl = "https://api.iranpayamak.com", HttpClient httpClient = null)
+        public FarazSMS(string apiKey, string baseUrl = "https://api.farazsms.com", HttpClient httpClient = null)
         {
             if (string.IsNullOrWhiteSpace(apiKey))
                 throw new ArgumentException("apiKey must not be empty.", nameof(apiKey));
