@@ -1,4 +1,4 @@
-// FarazSMS · IranPayamak (فراز اس ام اس · ایران پیامک) — https://farazsms.com · https://iranpayamak.com
+// Faraz SMS (فراز اس ام اس) — https://farazsms.com · https://docs.farazsms.com
 
 using System;
 using System.Collections.Generic;
@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 namespace FarazSMS
 {
     /// <summary>
-    /// Exception thrown when the FarazSMS / IranPayamak API returns an error envelope
+    /// Exception thrown when the Faraz SMS API returns an error envelope
     /// (<c>status == "error"</c>) or a non-success HTTP status code.
     /// </summary>
     public class FarazException : Exception
@@ -26,7 +26,7 @@ namespace FarazSMS
     }
 
     /// <summary>
-    /// Official .NET client for the FarazSMS / IranPayamak web services.
+    /// Official .NET client for the Faraz SMS web services.
     /// </summary>
     public class FarazSMS : IDisposable
     {
@@ -44,7 +44,7 @@ namespace FarazSMS
         /// <summary>
         /// Creates a new client.
         /// </summary>
-        /// <param name="apiKey">Your FarazSMS / IranPayamak API key. Sent as the <c>Api-Key</c> header.</param>
+        /// <param name="apiKey">Your Faraz SMS API key. Sent as the <c>Api-Key</c> header.</param>
         /// <param name="baseUrl">API base URL. Defaults to https://api.iranpayamak.com</param>
         /// <param name="httpClient">Optional custom <see cref="HttpClient"/>. If null, one is created and owned by this instance.</param>
         public FarazSMS(string apiKey, string baseUrl = "https://api.iranpayamak.com", HttpClient httpClient = null)

@@ -1,13 +1,15 @@
-# FarazSMS (.NET)
+# Faraz SMS (.NET)
 
-**FarazSMS · IranPayamak** — فراز اس ام اس · ایران پیامک
+**Faraz SMS** — فراز اس ام اس
 
-Official .NET client for the FarazSMS / IranPayamak web services.
+Official .NET client for the Faraz SMS web services.
 
 - Website: [https://farazsms.com](https://farazsms.com)
-- Panel: [https://iranpayamak.com](https://iranpayamak.com)
+- Pricing: [https://farazsms.com/price/](https://farazsms.com/price/)
+- Docs: [https://docs.farazsms.com](https://docs.farazsms.com)
+- OpenAPI: [https://docs.farazsms.com/openapi.json](https://docs.farazsms.com/openapi.json)
 
-Wraps all 63 endpoints — pattern/OTP sending, bulk SMS, reports, phonebook, and more. Uses only `System.Net.Http.HttpClient` and `System.Text.Json` — no external dependencies.
+Convenience methods cover the common send, report, pattern, and phonebook calls. Use `Request()` for any documented endpoint. Uses only `System.Net.Http.HttpClient` and `System.Text.Json` — no external dependencies.
 
 ## Install
 
@@ -55,7 +57,7 @@ class Program
 }
 ```
 
-Authentication uses the `Api-Key` header (case-sensitive). The default sender line is `90008361`, and every send includes `"number_format": "english"`.
+Authentication uses the `Api-Key` header (case-sensitive). The default API base URL is `https://api.iranpayamak.com`, matching [the official OpenAPI server](https://docs.farazsms.com/openapi.json). The default sender line is `90008361`, and every send includes `"number_format": "english"`.
 
 ## Methods
 
