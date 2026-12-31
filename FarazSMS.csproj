@@ -12,7 +12,7 @@
     <!-- NuGet package metadata -->
     <IsPackable>true</IsPackable>
     <PackageId>FarazSMS</PackageId>
-    <Version>1.1.2</Version>
+    <Version>1.1.3</Version>
     <Authors>FarazSMS</Authors>
     <Company>FarazSMS</Company>
     <Description>Official .NET client for Faraz SMS (فراز اس ام اس) — https://farazsms.com. Send pattern/OTP, bulk SMS, reports, phonebook, and more. Works on .NET Framework 4.6.1+ (incl. 4.8) and .NET Core/5+.</Description>
